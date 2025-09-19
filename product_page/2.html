@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MapleNest Clone</title>
+  <!-- Bootstrap CSS -->
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar py-2 bg-light">
+    <div class="container d-flex justify-content-between align-items-center flex-wrap text-center">
+      <span>📞 Have a question? Call us +18257985261</span>
+      <div>
+        <a href="#" class="me-2" style="text-decoration:none;" >Sign In</a>
+        <a href="#" class="me-2" style="text-decoration:none;"  >Sign Up</a>
+        <button class="btn btn-sm btn-outline-secondary">Seller</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <div class="container py-3 d-flex justify-content-between align-items-center flex-wrap">
+    <div class="logo fw-bold fs-4">MapleNest</div>
+    
+    <div class="search-bar d-flex flex-grow-1 mx-3" >
+      <a href="search.html" style="text-decoration:none;">
+        <form>
+      <input type="text" class="form-control" placeholder="Search By Product Name, Vendor or Category...">
+        </form>
+      </a>
+      <button class="btn btn-success"><i class="fa fa-search"></i></button>
+    </div>
+    
+    <div class="icons d-flex align-items-center">
+      <i class="fa-regular fa-heart fs-5 me-3"></i>
+      <i class="fa fa-shopping-cart fs-5"></i> <span class="ms-1">0</span>
+    </div>
+  
+  </div>
+
+  <!-- Navbar (Full width green, centered content) -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#"><i class="fa fa-bars me-2"></i> Categories</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-3">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">All Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Updates</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Order Track</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+<div>
+ <div class="container mt-5 mb-5">
+    <div class="row">
+        <div class="col-md-5">
+            <div class="product-image">
+                <img src="your-honey-image.jpg" class="img-fluid rounded" alt="Litchi Flower Honey">
+            </div>
+        </div>
+
+        <div class="col-md-7">
+            <h2 class="mb-3">
+                লিচু ফুলের মধু | Litchi Flower Honey
+            </h2>
+            <p class="text-muted">
+                পুষ্টিগুণ ও উপাদেয়তার দিকটি বিবেচনা করে যদি আমরা খাবারের একটি তালিকা করি, সে তালিকার প্রথম সারিতেই থাকবে মধুর নাম। এটি শরীরের জন্য উপকারী এবং নিয়মিত মধু সেবন করলে অসংখ্য রোগবালাই থেকে পরিত্রাণ পাওয়া যায়। এটি বৈজ্ঞানিকভাবেই প্রমাণিত।
+            </p>
+
+            <div class="d-flex align-items-center mb-3">
+                <div class="rating me-2">
+                    <i class="bi bi-star"></i>
+                    <i class="bi bi-star"></i>
+                    <i class="bi bi-star"></i>
+                    <i class="bi bi-star"></i>
+                    <i class="bi bi-star"></i>
+                </div>
+                <span>0 Rating of 0 orders</span>
+            </div>
+
+            <p><strong>Product Code (SKU):</strong> 125896</p>
+            <p><strong>Brand:</strong> BD</p>
+
+            <h3 class="mt-4 mb-2">USD. 1300</h3>
+            <p class="text-muted"><strong>Whole Sell:</strong> USD. 1000</p>
+
+            <div class="d-flex align-items-center mb-3">
+                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                <span class="text-success">In Stock</span>
+                <span class="ms-1">(1000 copies available)</span>
+            </div>
+            <p class="small text-danger">* Order before finish the stock</p>
+
+            <div class="d-flex align-items-center my-4">
+                <div class="input-group quantity-selector" style="width: 150px;">
+                    <button class="btn btn-outline-secondary" type="button" id="minus-btn">-</button>
+                    <input type="text" class="form-control text-center" value="1" id="product-quantity" readonly>
+                    <button class="btn btn-outline-secondary" type="button" id="plus-btn">+</button>
+                </div>
+                <span class="ms-2">(1000 available)</span>
+            </div>
+
+            <div class="d-flex my-4">
+                <button class="btn btn-warning add-to-cart me-2" id="add-to-cart-btn">
+                    <i class="bi bi-cart me-2"></i>Add To Cart
+                </button>
+                <button class="btn btn-success buy-now">Buy Now</button>
+            </div>
+
+            <div id="error-message" class="alert alert-danger mt-3" style="display: none;">
+                <i class="bi bi-exclamation-triangle me-2"></i>Ops! An error occurred. Please try again.
+            </div>
+
+            <div class="d-flex justify-content-between my-3">
+                <a href="#" class="text-muted"><i class="bi bi-heart me-1"></i>Add to Wishlist</a>
+                <a href="#" class="text-muted"><i class="bi bi-share me-1"></i>Share This Item</a>
+            </div>
+
+            <hr>
+
+            <div class="d-flex justify-content-between my-3">
+                <div class="d-flex align-items-center">
+                    <i class="bi bi-arrow-return-left me-2"></i>
+                    <span>7 Days Happy Return</span>
+                </div>
+                <div class="d-flex align-items-center">
+                    <i class="bi bi-truck me-2"></i>
+                    <span>Cash On Delivery</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</div>
+<!-- Footer -->
+
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-column">
+            <h3>MapleNest</h3>
+            <p>MapleNest is your trusted online destination for fashion, beauty, and handmade treasures. Discover a curated selection of women's and men's apparel—from elegant sarees to modern shirts—along with organic skincare and unique jewelry, all designed to bring style and quality to your everyday life.</p>
+            <div class="social-icons">
+                <a href="#" class="icon facebook">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-facebook" viewBox="0 0 16 16">
+                        <path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.582-.001.001 3.582.001 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.427c0-2.006 1.127-3.111 3.065-3.111.874 0 1.765.157 1.765.157v1.928h-1.009c-.945 0-1.155.572-1.155 1.102v1.488h2.05l-.326 2.008h-1.724v5.625C13.074 15.397 16 12.067 16 8.049z"/>
+                    </svg>
+                </a>
+                <a href="#" class="icon whatsapp">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-whatsapp" viewBox="0 0 16 16">
+                        <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L.082 14.933a.64.64 0 0 0 .964.645l3.86-1.545a7.925 7.925 0 0 0 3.755.932c4.366 0 7.925-3.558 7.926-7.926a7.863 7.863 0 0 0-2.343-5.624zM7.994 14.184c-1.332 0-2.585-.413-3.66-1.196l-.26-.155-2.906 1.164 1.258-3.692-.162-.272c-.871-1.464-1.341-3.153-1.341-4.897C2.071 4.545 4.79 1.83 8.006 1.83c3.218 0 5.827 2.715 5.827 6.05c0 3.336-2.609 6.05-5.827 6.05zM11.536 8.943c-.234-.117-.997-.492-1.153-.55c-.156-.057-.27-.086-.385.086s-.44.55-.53.66c-.09.117-.18.132-.335.057s-.686-.253-.827-.42c-.14-.167-.282-.398-.4-.585-.117-.188-.016-.29.09-.398.09-.09.2-.234.33-.35c.13-.117.174-.2.26-.33c.09-.13.045-.246-.016-.385-.057-.14-.52-.152-1.09-.28a4.925 4.925 0 0 0-1.41-.05c-.14.01-.3.01-.45.01-.256 0-.39.12-.51.246s-.11.27-.02.42c.09.15.42.49.52.66s1.04 1.76 2.53 2.54c.48.246.86.385 1.15.49c.29.103.55.086.76.05.21-.035.65-.265.75-.52s.14-.49.08-.59z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="footer-column">
+            <h3>Info</h3>
+            <ul>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Refund and Returns Policy</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Menu</h3>
+            <ul>
+                <li><a href="#">Cart</a></li>
+                <li><a href="#">Login</a></li>
+                <li><a href="#">Registration</a></li>
+                <li><a href="#">Vendor Register</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Conatct US</h3>
+            <p>753 Cherry Street, Suite 300, Saskatoon, SK S7K 3G1</p>
+            <p>Email: <a href="mailto:hello@maplenest.top">hello@maplenest.top</a></p>
+            <p>Contact No: +18257985261</p>
+        </div>
+    </div>
+</footer>
+
+<div class="footer-bottom">
+    <p>&copy; All Rights Reserved By MapleNest</p>
+</div>
+
+
+
+
+  <!-- WhatsApp Floating Icon -->
+  <div class="whatsapp">
+    <i class="fab fa-whatsapp"></i>
+  </div>
+
+
+
+
+  <!-- Bootstrap JS -->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="product.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
